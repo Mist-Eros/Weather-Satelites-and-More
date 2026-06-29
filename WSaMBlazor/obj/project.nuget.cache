@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "vM7Ts/HhrSc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Raine\\Web Apps\\Weather Satelites and More\\WSaMBlazor\\WSaMBlazor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Raine\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.9\\microsoft.aspnetcore.app.internal.assets.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}
